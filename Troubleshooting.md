@@ -2,7 +2,7 @@
 
 The Open.Nat solution includes the Open.Nat.ConsoleTest project that can be used for Troubleshooting. Just download the code and run it.
 
-![Output Example](http://prntscr.com/3jm4m4) 
+![Output Example](https://dl-web.dropbox.com/get/Capturas%20de%20pantalla/Captura%20de%20pantalla%202014-05-15%2002.51.00.png?_subject_uid=13595140&w=AAAAbW3fgcRtEEk2FL-hEeqQLTrNjg4cVLqaICC7vAfe3w) 
 
 ### Enabling tracing in your project
 
