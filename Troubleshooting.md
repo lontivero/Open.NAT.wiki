@@ -2,8 +2,24 @@
 
 The Open.Nat solution includes the Open.Nat.ConsoleTest project that can be used for Troubleshooting. Just download the code and run it.
 
-![Output Example](https://dl-web.dropbox.com/get/Capturas%20de%20pantalla/Captura%20de%20pantalla%202014-05-15%2002.51.00.png?_subject_uid=13595140&w=AAAAbW3fgcRtEEk2FL-hEeqQLTrNjg4cVLqaICC7vAfe3w) 
-
+```
+Your IP: 181.110.171.21
+Added mapping: 181.110.171.21:1700 -> 127.0.0.1:1600Mapping List
++------+-------------------------------+--------------------------------+----------------------------------+
+| PROT | PUBLIC (Reacheable)           | PRIVATE (Your computer)        | Descriptopn                      |
++------+----------------------+--------+-----------------------+--------+----------------------------------+
+|      | IP Address           | Port   | IP Address            | Port   |                                  |
++------+----------------------+--------+-----------------------+--------+----------------------------------+
+|  TCP | 181.110.171.21       |  21807 | 10.0.0.5              |  32400 | Plex Media Server                |
+|  UDP | 181.110.171.21       |  25911 | 10.0.0.6              |  25911 | Skype UDP at 10.0.0.6:25911 (2693)|
+|  TCP | 181.110.171.21       |  25911 | 10.0.0.6              |  25911 | Skype TCP at 10.0.0.6:25911 (2693)|
+|  TCP | 181.110.171.21       |   1700 | 10.0.0.6              |   1600 | Open.Nat Testing                 |
++------+----------------------+--------+-----------------------+--------+----------------------------------+
+[Removing TCP mapping] 181.110.171.21:1700 -> 127.0.0.1:1600
+[Done]
+[SUCCESS]: Test mapping effectively removed ;)
+Press any kay to exit...
+```
 ### Enabling tracing in your project
 
 Open.Nat provides its own TraceSource in order to enable applications to trace the execution of the library's code and find issues. To enable the tracing you can add the following two lines of code:
