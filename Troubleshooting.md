@@ -33,9 +33,9 @@ NatUtility.TraceSource.Listeners.Add(new ConsoleListener());
 ```
 
 The first line specifies the tracing level to use and the levels used by Open.Nat are: Verbose, Error, Warning and Information. You should set it to Information first and switch to Verbose if erros occur. The scond line add a trace listener and you can choose the one that is better for you, some of the available listeners are:
-* System.Diagnostics.ConsoleTraceListener
-* System.Diagnostics.TextWriterTraceListener
-* System.Diagnostics.EventLogTraceListener
+* [System.Diagnostics.ConsoleTraceListener](http://msdn.microsoft.com/en-us/library/vstudio/system.diagnostics.consoletracelistener)
+* [System.Diagnostics.TextWriterTraceListener](http://msdn.microsoft.com/en-us/library/vstudio/system.diagnostics.textwritertracelistener)
+* [System.Diagnostics.EventLogTraceListener](http://msdn.microsoft.com/en-us/library/vstudio/system.diagnostics.eventlogtracelistener)
 
 **Code Example**
 
