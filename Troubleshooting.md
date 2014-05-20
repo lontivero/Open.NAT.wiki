@@ -1,6 +1,6 @@
 ### Using Open.Nat.ConsoleTest project
 
-The Open.Nat solution includes the [Open.Nat.ConsoleTest|ConsoleTest] project that can be used for Troubleshooting. Just download the code and run it.
+The Open.Nat solution includes the [[Open.Nat.ConsoleTest|ConsoleTest]] project that can be used for Troubleshooting. Just download the code and run it.
 
 ```
 Your IP: 181.110.171.21
