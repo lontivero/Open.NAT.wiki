@@ -1,6 +1,6 @@
 ### Using Open.Nat.ConsoleTest project
 
-The Open.Nat solution includes the Open.Nat.ConsoleTest project that can be used for Troubleshooting. Just download the code and run it.
+The Open.Nat solution includes the [Open.Nat.ConsoleTest|ConsoleTest] project that can be used for Troubleshooting. Just download the code and run it.
 
 ```
 Your IP: 181.110.171.21
@@ -25,7 +25,7 @@ Read more about [[ConsoleTest|ConsoleTest]]
 
 ### Enabling tracing in your project
 
-Open.Nat provides its own TraceSource in order to enable applications to trace the execution of the library's code and find issues. To enable the tracing you can add the following two lines of code:
+Open.Nat provides its own [TraceSource](http://msdn.microsoft.com/en-us/library/vstudio/system.diagnostics.tracesource) in order to enable applications to trace the execution of the library's code and find issues. To enable the tracing you can add the following two lines of code:
 
 ```c#
 NatUtility.TraceSource.Switch.Level = SourceLevels.Verbose;
