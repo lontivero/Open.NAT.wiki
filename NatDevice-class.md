@@ -1,6 +1,6 @@
 ## Methods
 
-### CreatePortMapAsync(Open.Nat.Mapping) 
+### CreatePortMapAsync(Mapping) 
 Creates the port map asynchronous. 
 
 **Parameters**:
@@ -16,7 +16,7 @@ Creates the port map asynchronous.
 
 
 
-### DeletePortMapAsync(Open.Nat.Mapping) 
+### DeletePortMapAsync(Mapping) 
 Deletes a mapped port asynchronous. 
 
 **Parameters**:
@@ -67,7 +67,7 @@ The public IP addrees
 
 
 
-### GetSpecificMappingAsync(Open.Nat.Protocol,System.Int32) 
+### GetSpecificMappingAsync(Protocol,System.Int32) 
 Gets the specified mapping asynchronous. 
 
 **Parameters**
