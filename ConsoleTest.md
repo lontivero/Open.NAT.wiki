@@ -1,6 +1,3 @@
-ConsoleTest
------------
-
 ConsoleTest is a simple windows console .NET applications that performs just a couple of verifications in order to determinate if the NAT device is there and has UPnp or PNP enabled. It
 * Gets the external IP address,
 * Creates a new mapping [ExternalIP]:1700 -> [InternalIP]:1600,
