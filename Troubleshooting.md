@@ -20,6 +20,9 @@ Added mapping: 181.110.171.21:1700 -> 127.0.0.1:1600Mapping List
 [SUCCESS]: Test mapping effectively removed ;)
 Press any kay to exit...
 ```
+
+Read more about [[ConsoleTest|ConsoleTest]]
+
 ### Enabling tracing in your project
 
 Open.Nat provides its own TraceSource in order to enable applications to trace the execution of the library's code and find issues. To enable the tracing you can add the following two lines of code:
