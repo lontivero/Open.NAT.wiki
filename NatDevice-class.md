@@ -1,4 +1,3 @@
-
 ## Methods
 
 ### CreatePortMapAsync(Open.Nat.Mapping) 
