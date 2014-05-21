@@ -29,7 +29,8 @@ Deletes a mapped port asynchronous.
     device.DeletePortMapAsync(new Mapping(Protocol.Tcp, 1700, 1600));
             
 
-**Exceptions**: _[[MappingException|MappingExceptionClass]]_
+**Exceptions**: _[[MappingException|MappingExceptionClass]]_ is thrown with details. Common reason are:
++ Error 714: (NoSuchEntryInArray) when the is an attempt to delete a non-opened port 
 
 
 ### GetAllMappingsAsync 
