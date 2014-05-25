@@ -1,3 +1,4 @@
+
  Represents a NAT device and provides access to the operation set that allows open (forward) ports, close ports and get the externa (visible) IP address. 
 
 
