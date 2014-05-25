@@ -1,5 +1,4 @@
 
-
 ---
 ##### TraceSource
 
@@ -73,7 +72,7 @@ _C# code_
 ---
 ##### PortMapper
 
- Specifies the protocol that should be used for searching a NAT device. [[PortMapper enum|NatUtility.PortMapper]] For example, if the value is Upnp, the discovery process will search only for Upnp devices. 
+ Specifies the protocol that should be used for searching a NAT device. [[PortMapper enum|PortMapper]] For example, if the value is Upnp, the discovery process will search only for Upnp devices. 
 
 
 
