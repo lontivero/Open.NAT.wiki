@@ -1,5 +1,5 @@
-+ [[NatUtility class|NatUtility]]. 
-+ [[MatDevice class|NatDevice]]
-+ [[Mapping class|Mapping]]
-+ [[MappingException class|MappingException]]
++ [[NatUtility class|NatUtility-class]]. 
++ [[MatDevice class|NatDevice-class]]
++ [[Mapping class|Mapping-class]]
++ [[MappingException class|MappingException-class]]
 + [[PortMapper Enum|PortMapper]]
