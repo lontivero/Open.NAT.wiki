@@ -1,5 +1,3 @@
-# NatDevice
-
  Represents a NAT device and provides access to the operation set that allows open (forward) ports, close ports and get the externa (visible) IP address. 
 
 
@@ -11,7 +9,7 @@
 
 |Name | Description |
 |-----|------|
-|mapping: |The [Mapping](Mapping) entry.|
+|mapping: |The [[Mapping|Mapping]] entry.|
 _C# code_
 
 ```c#
@@ -19,7 +17,7 @@ _C# code_
     
 ```
 
-_MappingException_: MappingException
+[[MappingException|MappingException]]: MappingException
 
 
 
@@ -30,7 +28,7 @@ _MappingException_: MappingException
 
 |Name | Description |
 |-----|------|
-|mapping: |The [Mapping](Mapping) entry.|
+|mapping: |The [[Mapping|Mapping]] entry.|
 _C# code_
 
 ```c#
@@ -38,8 +36,7 @@ _C# code_
     
 ```
 
-_MappingException_: _[[MappingException|MappingExceptionClass]]_ is thrown with details. Common reason are:
-+ Error 714: (NoSuchEntryInArray) when the is an attempt to delete a non-opened port 
+[[MappingException|MappingException]]: MappingException-class
 
 
 
@@ -61,7 +58,7 @@ _C# code_
     
 ```
 
-_MappingException_: MappingException
+[[MappingException|MappingException]]: MappingException
 
 
 
@@ -79,7 +76,7 @@ _C# code_
     
 ```
 
-_MappingException_: MappingException
+[[MappingException|MappingException]]: MappingException
 
 
 
@@ -95,4 +92,3 @@ _MappingException_: MappingException
 
 Returns:  The matching mapping 
 
-            
