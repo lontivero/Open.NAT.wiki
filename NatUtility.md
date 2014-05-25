@@ -1,3 +1,6 @@
+
+
+---
 ##### TraceSource
 
  The [[TraceSource|http://msdn.microsoft.com/en-us/library/vstudio/system.diagnostics.tracesource]] instance used for debugging and [[Troubleshooting|https://github.com/lontivero/Open.Nat/wiki/Troubleshooting]]
@@ -34,7 +37,7 @@ _C# code_
 
 
 
-> Once started, it continues searching for NAT devices and never stops. It has to be stopped invoking [StopDiscovery](#StopDiscovery). It is a good idea to let it run for a couple of seconds before to stop it. 
+> Once started, it continues searching for NAT devices and never stops. It has to be stopped invoking [StopDiscovery](#stopdiscovery). It is a good idea to let it run for a couple of seconds before to stop it. 
 
 
 
@@ -77,7 +80,7 @@ _C# code_
 ---
 ##### DiscoveryTimeout
 
- Specifies the maximun time (in milliseconds) that the discovery process can run before stop and fail. Searching timeout are notified using event [DiscoveryTimeout](#DiscoveryTimeout) Default: 5000 (5 seconds) 
+ Specifies the maximun time (in milliseconds) that the discovery process can run before stop and fail. Searching timeout are notified using event [DiscoveryTimeout](#discoverytimeout) Default: 5000 (5 seconds) 
 
 [[T:System.ArgumentOutOfRangeException|T:System.ArgumentOutOfRangeException]]: if value is less or equal to 0.
 
@@ -109,7 +112,7 @@ _C# code_
 ---
 ##### DiscoveryTimedout
 
- Occurs when a NAT device is not found before the elapsed time specified by [DiscoveryTimeout](#DiscoveryTimeout)
+ Occurs when a NAT device is not found before the elapsed time specified by [DiscoveryTimeout](#discoverytimeout)
 
 _C# code_
 
@@ -121,7 +124,7 @@ _C# code_
 
 
 
-> Before to raise this event Open.NAT stops the discovery process. Developers can increase the [DiscoveryTimeout](#DiscoveryTimeout) value and try again restarting the discovery with [StartDiscovery](#StartDiscovery) method. 
+> Before to raise this event Open.NAT stops the discovery process. Developers can increase the [DiscoveryTimeout](#discoverytimeout) value and try again restarting the discovery with [StartDiscovery](#startdiscovery) method. 
 
 
 
@@ -141,6 +144,16 @@ _C# code_
 
 
 > This event should never be raised except for really exceptional situations and this iis only thrown while in the discovery stage. 
+
+
+
+---
+##### Encode(System.String)
+
+ The message sent to discover all uPnP devices on the network 
+
+Returns: 
+
 
 
 ---
