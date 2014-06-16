@@ -13,7 +13,7 @@ Here you have the Top 10 reasons that make Open.NAT a good candidate for you pro
  If after some time a NAT is not discovered, you can be sure there isn't any NAT available for Open.NAT. This can be because the NAT doesn't support Upnp nor Pmp (or the they are not enabled) or because there is simply no NATs.
  Open.NAT allows to specify a discovery timeout in order to stop the discovery process and let the host application know that no NAT was find.
 ### Performance, performance and ... performance
- The discovery process in Mono.Nat is a very time consuming task because it asks all divices in the LAN for all the services they support. It generates a lot of network traffic and the, it has to process all the responses.
+ The discovery process in Mono.Nat is a very time consuming task because it asks all devices in the LAN for all the services they support. It generates a lot of network traffic and the, it has to process all the responses.
  Open.NAT only asks for those services capable to map ports, improving drastically the discovery process. 
 ### WANIPConnection and WANPPPConnection
  Open.NAT works not only for NATs supporting WANIPConnection service type but also WANPPPConnection service type. To do this, it has to deal with some inexpensive ADSL modems that respond with wrong service type and that used to support only WANPPPConnection.
@@ -23,7 +23,7 @@ Here you have the Top 10 reasons that make Open.NAT a good candidate for you pro
 You! Of course you need it and for that reason Open.NAT has a wiki page with the API reference, Code examples, Troubleshooting, Errors, Warnings and an always improving Home page.
 ### Support, of course
  I am working hard to make Open.NAT the best library in its type and to achieve that goal get feedback and give support is on top of the priority list.
-### Excelent Tracing capabilities
+### Excellent Tracing capabilities
  If developers find problems and need support, they can enable the code tracing in Verbose (or All) level and get the full detail about what is going on inside, with the requests/responses, warnings, errors, stacktraces, etc.
  They can also use the Open.Nat.ConsoleTest project to play with Open.Nat and reproduce problems. 
 
@@ -33,7 +33,7 @@ You! Of course you need it and for that reason Open.NAT has a wiki page with the
 ### Backward compatibility with Mono.Nat
 If well it is not warrantied, Open.NAT looks and feels like Mono.Nat except for the async methods and the added properties and features.
 ### Fixes and code quality
-Open.NAT uses .NET Framework 4.5 and thanks to that its code is a lot clearer, easy to read, mantain and debug. It also includes several new goodnesses and fixes.
+Open.NAT uses .NET Framework 4.5 and thanks to that its code is a lot clearer, easy to read, maintain and debug. It also includes several new goodnesses and fixes.
 ### WANIPConnection v.2
 WANIPConnection v.2 incorporates methods very useful in very common scenarios that will increase the Open.NAT performance. Currently I am working on that.
 ### Strong named assembly
