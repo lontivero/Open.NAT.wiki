@@ -31,7 +31,7 @@ You! Of course you need it and for that reason Open.NAT has a wiki page with the
 ## No very good reasons
 
 ### Backward compatibility with Mono.Nat
-If well it is not warrantied, Open.NAT looks and feels like Mono.Nat except for the async methods and the added properties and features.
+If well it is not warrantied, Open.NAT (v1) looks and feels like Mono.Nat except for the async methods and the added properties and features. Version 2.0 is completly different.
 ### Fixes and code quality
 Open.NAT uses .NET Framework 4.5 and thanks to that its code is a lot clearer, easy to read, maintain and debug. It also includes several new goodnesses and fixes.
 ### WANIPConnection v.2
