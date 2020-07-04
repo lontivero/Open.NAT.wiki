@@ -1,3 +1,11 @@
-Welcome to the Open.NAT wiki ;)
+<img rel="logo" src="https://github.com/lontivero/Open.Nat/raw/gh-pages/images/logos/128.jpg" style="float: left;">
 
-First of all you could be interested on reading [ten reasons](https://github.com/lontivero/Open.NAT/wiki/Why-Open.NAT) that make Open.NAT a good candidate for you projects, or you could skip that and go directly to the API reference. 
+## Welcome to the Open.NAT wiki ;)
+
+Open.NAT is a lightweight and easy-to-use class library to allow port forwarding in NAT devices that support UPNP (Universal Plug & Play) and/or PMP (Port Mapping Protocol).
+
+If you're still deciding to use Open.NAT or not, you can read [ten reasons why you should use Open.NAT](https://github.com/lontivero/Open.NAT/wiki/Why-Open.NAT).
+
+### Development
+
+Open.NAT is being developed by [Lucas Ontivero](http://geeks.ms/blogs/lontivero) ([@lontivero](https://github.com/lontivero)).
